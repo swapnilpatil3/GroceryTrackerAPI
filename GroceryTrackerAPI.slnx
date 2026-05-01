@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="GroceryTrackerAPI/GroceryTrackerAPI.csproj" />
+  <Project Path="TaskApp.DAL/TaskApp.DAL.csproj" Id="01a128cc-b621-47e2-bbb4-6ef8a961a079" />
+  <Project Path="TaskApp.Model/TaskApp.Model.csproj" Id="d6627f1e-5d15-423d-9f69-76eb09fb36d5" />
+  <Project Path="TaskApp.Service/TaskApp.Service.csproj" Id="668f705a-24c9-4309-9815-657e1864cc0c" />
+</Solution>
